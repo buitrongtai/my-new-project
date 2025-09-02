@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Bản Thân</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 30px;
+        }
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin: 0 auto;
+            display: block;
+            border: 5px solid #fff;
+            object-fit: cover;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        section {
+            background: #fff;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background: #3498db;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 30px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="https://via.placeholder.com/200" alt="Ảnh đại diện" class="profile-img">
+            <h1>Họ và Tên Của Bạn</h1>
+            <p>Chuyên ngành/Nghề nghiệp của bạn</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>Giới Thiệu</h2>
+            <p>Xin chào! Tôi là [Tên của bạn], một [vị trí/nghề nghiệp] đam mê [lĩnh vực quan tâm]. Tôi tốt nghiệp [trường đại học/khóa học] với chuyên ngành [chuyên ngành].</p>
+            <p>Với [số năm] năm kinh nghiệm trong lĩnh vực [lĩnh vực], tôi luôn nỗ lực để [mục tiêu/phương châm cá nhân].</p>
+        </section>
+
+        <section id="skills">
+            <h2>Kỹ Năng</h2>
+            <div class="skills">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Thiết kế đáp ứng</span>
+                <span class="skill">Làm việc nhóm</span>
+                <span class="skill">Giải quyết vấn đề</span>
+                <!-- Thêm các kỹ năng khác tại đây -->
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Kinh Nghiệm Làm Việc</h2>
+            <h3>Vị trí công việc - Công ty</h3>
+            <p><em>Tháng/Năm bắt đầu - Tháng/Năm kết thúc</em></p>
+            <ul>
+                <li>Mô tả công việc và thành tựu 1</li>
+                <li>Mô tả công việc và thành tựu 2</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Học Vấn</h2>
+            <h3>Tên Trường Đại Học/Cao Đẳng</h3>
+            <p>Chuyên ngành: [Tên chuyên ngành]</p>
+            <p>Năm tốt nghiệp: [Năm]</p>
+        </section>
+
+        <section id="contact">
+            <h2>Liên Hệ</h2>
+            <p>Email: <a href="mailto:email@example.com">email@example.com</a></p>
+            <p>Điện thoại: [Số điện thoại]</p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+            <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 - [Tên của bạn]. All rights reserved.</p>
+    </footer>
+</body>
+</html>
